@@ -28,8 +28,6 @@ A **responsive introduction page** for the **General Knowledge Quiz App**, desig
 ### 📱 Mobile View
 ![Mobile Screenshot](./mobile.jpeg)
 
-> Make sure to create a `screenshots` folder in your repo and add the images.
-
 ---
 
 ## 🚀 Live Links
