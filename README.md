@@ -23,10 +23,10 @@ A **responsive introduction page** for the **General Knowledge Quiz App**, desig
 ## 🖼️ Screenshots
 
 ### 💻 Desktop View
-![Desktop Screenshot](./screenshots/desktop.png)
+![Desktop Screenshot](./desktop.png)
 
 ### 📱 Mobile View
-![Mobile Screenshot](./screenshots/mobile.png)
+![Mobile Screenshot](./mobile.jpeg)
 
 > Make sure to create a `screenshots` folder in your repo and add the images.
 
